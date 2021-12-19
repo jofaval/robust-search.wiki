@@ -1,0 +1,36 @@
+All the changes made to this project, wether they are bugfixes, additions, modifications, etc. First updated in the CHANGELOG.md at the root of the repository
+
+## 2021-12-19
+### Added
+- Wiki pages (Home and Parameters)
+- Add CHANGELOG to Wiki
+
+### Modified
+- CHANGELOG.md formatting
+
+## 2021-12-06 (v1.0.7 - v1.0.?)
+### Added
+- Implemented ignoreChars
+- Refactor default params
+
+## 2021-12-05 (v1.0.5 - v1.0.7)
+### Added
+- justThere in search implemented
+- Refactored parameters doc, and polished mistakes in es docs
+- Renamed searchNot to exclude
+- Renamed notQuite to unalike
+- Implemented filter in search/exclude
+- Added isNotMatch
+- Search/Exclude now work with JSON Arrays
+- Implemented exact standalone function
+- Documented the new String.prototype implementations
+
+## 2021-12-04 (v1.0.0 - v1.0.4 )
+### Added
+- Project started
+- Github repository created
+- Draft defined
+- npm package created
+- equal, almost and search implemented (and their counterpars; different, unalike, exclude)
+- String prototype implementations
+- Implemented contains
