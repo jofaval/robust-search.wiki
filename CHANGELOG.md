@@ -1,6 +1,25 @@
-All the changes made to this project, wether they are bugfixes, additions, modifications, etc. First updated in the CHANGELOG.md at the root of the repository
+All the changes made to this project, wether they are bugfixes, additions, modifications, etc. First updated in the CHANGELOG.md at the root of the repository.
 
-## 2021-12-19
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## 2022-01-03 (v1.0.8)
+### Added
+- CHANGELOD.md standards
+
+### Modified
+- Updated wiki pages
+
+## 2022-01-01 (v1.0.8)
+### Added
+- Instalation guide on all langs
+- NPM Package badge
+
+### Modified
+- Add missing javascript lang on markdown
+- CHANGELOG.md versions
+
+## 2021-12-19 (v1.0.7)
 ### Added
 - Wiki pages (Home and Parameters)
 - Add CHANGELOG to Wiki
